@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pilih tiket — Enteria</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;700;900&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .denah-figure img { width: 100%; height: auto; display: block; border-radius: 12px; }
+    .denah-figure figcaption { margin-top: .75rem; }
+    .cat-list { list-style: none; margin: 0; padding: 0; }
+    .cat-list li { display: flex; gap: .75rem; align-items: flex-start; padding: .9rem 0; border-bottom: 1px solid rgba(127,127,127,.25); }
+    .cat-list li:last-child { border-bottom: 0; }
+    .cat-dot { width: 12px; height: 12px; border-radius: 3px; flex: 0 0 12px; margin-top: .35rem; background: var(--cat-color); }
+    .cat-list strong { display: block; margin-bottom: .2rem; }
+    .cat-list p { margin: 0; }
+    .info-list { margin: 1rem 0 0; padding-left: 1.2rem; }
+    .info-list li { margin-bottom: .5rem; }
+  </style>
+</head>
+        <link rel="icon" type="image/webp" href="assets/images/LOGOENTERIAWEB.webp">
+<body>
+<header class="site-header">
+  <a href="index.html" class="logo"><img src="assets/images/ENTERIA.png" alt="ENTERIA" class="logo-img"></a>
+  <button class="menu-btn" aria-expanded="false" aria-label="Buka menu">Menu</button>
+  <nav class="site-nav">
+    <a href="index.html">Home</a>
+    <a href="konser.html">Concert</a>
+    <a href="artis.html">Lineup</a>
+    <a href="Denah Stage.html">Stage</a>
+    <a href="tentang.html">About</a>
+    <a href="faq.html">FAQ</a>
+    <a href="kontak.html">Contact</a>
+    <a href="tiket.html" class="nav-cta">Buy Ticket</a>
+  </nav>
+</header>
+<main>
+<section class="page-hero">
+  <div class="wrap">
+    <h1>Pilih tiket</h1>
+    <p>Atur jumlah tiket untuk setiap kategori. Maksimal 10 tiket per transaksi.</p>
+  </div>
+</section>
+
+<!-- Denah stage -->
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <h2>DENAH STAGE · STADION GELORA BUNG KARNO</h2>
+    </div>
+    <figure class="denah-figure">
+      <img src="assets/images/Denah Stage GBK.webp" alt="Denah stage konser di Stadion Gelora Bung Karno dengan area Festival A dan B, VIP, dan Reguler">
+      <figcaption class="note">Denah ilustrasi. Posisi area dapat berubah sesuai kebutuhan penyelenggara.</figcaption>
+    </figure>
+
+    <div style="margin-top:2rem">
+      <h3 style="margin-bottom:.5rem">Keterangan kategori</h3>
+      <ul class="cat-list">
+        <li style="--cat-color:#f5e100">
+          <span class="cat-dot"></span>
+          <div>
+            <strong>Reguler</strong>
+            <p>Tribun bawah (kuning) di depan panggung, serta tribun atas dan tribun samping. Harga paling terjangkau.</p>
+          </div>
+        </li>
+        <li style="--cat-color:#6ef0b0">
+          <span class="cat-dot"></span>
+          <div>
+            <strong>Festival</strong>
+            <p>Area berdiri di depan panggung, terbagi menjadi Festival A dan Festival B. Suasana paling ramai dan energik.</p>
+          </div>
+        </li>
+        <li style="--cat-color:#8b1a1a">
+          <span class="cat-dot"></span>
+          <div>
+            <strong>VIP</strong>
+            <p>Kursi VIP di sisi kiri dan kanan area festival, dengan posisi yang lebih dekat ke panggung dan pengalaman menonton yang lebih nyaman.</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- Pilihan tiket -->
+<section>
+  <div class="wrap layout">
+    <div>
+      <div class="section-head">
+        <h2>Pilihan tiket</h2>
+      </div>
+      <div id="tier-list" aria-label="Kategori tiket"></div>
+
+      <div style="margin-top:2rem">
+        <h3 style="margin-bottom:.5rem">Informasi penting</h3>
+        <ul class="info-list">
+          <li>Tiket sudah termasuk akses masuk venue sesuai kategori yang dipilih.</li>
+          <li>Maksimal 10 tiket untuk setiap transaksi. Untuk pesanan lebih banyak, hubungi kami lewat halaman kontak.</li>
+          <li>Biaya layanan 5% ditambahkan saat checkout.</li>
+          <li>Tiket yang sudah dibeli tidak dapat dikembalikan, kecuali acara dibatalkan oleh penyelenggara.</li>
+          <li>Tiket hanya berlaku untuk tanggal, venue, dan kategori yang tertera pada pesanan.</li>
+          <li>Bawa kode pesanan dan identitas sesuai nama pemesan saat masuk venue.</li>
+        </ul>
+      </div>
+    </div>
+
+    <aside class="summary" aria-labelledby="sum-title">
+      <h3 id="sum-title">Ringkasan</h3>
+      <ul class="lines" id="summary-lines"></ul>
+      <div class="total-row"><span>Total <span class="muted">(<span id="total-qty">0</span> tiket)</span></span><strong id="total-harga">Rp 0</strong></div>
+      <button class="btn" id="next-btn" type="button" disabled>Lanjut ke checkout</button>
+      <p class="note">Tiket sudah termasuk akses masuk venue. Biaya layanan 5% ditambahkan saat checkout.</p>
+    </aside>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <p>© <span id="year">2026</span> Enteria. Semua hak dilindungi.</p>
+  <nav>
+    <a href="syarat.html">Syarat &amp; ketentuan</a>
+    <a href="faq.html">FAQ</a>
+    <a href="kontak.html">Kontak</a>
+  </nav>
+</footer>
+<script src="js/main.js"></script>
+<script src="js/tiket.js"></script>
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Checkout — Enteria</title>
+  <link rel="icon" type="image/webp" href="assets/images/LOGOENTERIAWEB.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;700;900&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/init.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <a href="index.html" class="logo"><img src="assets/images/ENTERIA.png" alt="ENTERIA" class="logo-img"></a>
+  <button class="menu-btn" aria-expanded="false" aria-label="Buka menu">Menu</button>
+  <nav class="site-nav">
+    <a href="index.html">Home</a>
+    <a href="konser.html">Concert</a>
+    <a href="artis.html">Lineup</a>
+    <a href="Denah_Stage.html">Stage</a>
+    <a href="tentang.html">About</a>
+    <a href="faq.html">FAQ</a>
+    <a href="kontak.html">Contact</a>
+    <a href="tiket.html" class="nav-cta">Buy Ticket</a>
+  </nav>
+</header>
+
+<main>
+<section class="page-hero">
+  <div class="wrap">
+    <h1>Checkout</h1>
+    <p>Isi data pemesan, lalu scan QRIS untuk membayar.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap layout">
+    <form id="checkout-form" novalidate>
+      <h3 class="mb-lg">Data pemesan</h3>
+      <div class="field">
+        <label for="nama">Nama lengkap</label>
+        <input id="nama" name="nama" type="text" autocomplete="name" placeholder="Nama sesuai KTP">
+        <span class="err" data-err="nama"></span>
+      </div>
+      <div class="field">
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" autocomplete="email" placeholder="nama@email.com">
+        <span class="err" data-err="email"></span>
+      </div>
+      <div class="field">
+        <label for="telp">Nomor HP</label>
+        <input id="telp" name="telp" type="tel" autocomplete="tel" placeholder="081234567890">
+        <span class="err" data-err="telp"></span>
+      </div>
+
+      <input type="hidden" name="bayar" value="qris">
+
+      <div class="qris-box">
+        <p class="qris-label">METODE PEMBAYARAN</p>
+        <h3>QRIS</h3>
+        <div class="qris-frame">
+          <span>QRIS akan tampil di sini</span>
+          <img src="assets/images/BARCODEENTER.png" alt="Kode QRIS pembayaran Enteria">
+        </div>
+        <p class="note">Scan kode QRIS di atas dengan aplikasi pembayaran kamu, lalu klik tombol di bawah setelah membayar.</p>
+      </div>
+
+      <button class="btn" type="submit">Saya sudah bayar</button>
+      <p class="note">Dengan membayar, kamu menyetujui <a class="link" href="syarat.html">syarat &amp; ketentuan</a>.</p>
+    </form>
+
+    <aside class="summary" aria-labelledby="ord-title">
+      <h3 id="ord-title">Pesanan kamu</h3>
+      <div id="order-summary"></div>
+      <p class="note"><a class="link" href="tiket.html">Ubah pilihan tiket</a></p>
+    </aside>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <p>© <span id="year">2026</span> Enteria. Semua hak dilindungi.</p>
+  <nav>
+    <a href="syarat.html">Syarat &amp; ketentuan</a>
+    <a href="faq.html">FAQ</a>
+    <a href="kontak.html">Kontak</a>
+  </nav>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/checkout.js"></script>
+</body>
+</html>
